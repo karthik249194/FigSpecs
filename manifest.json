@@ -1,0 +1,13 @@
+{
+  "name": "FigSpecs",
+  "id": "1612756059828219731",
+  "api": "1.0.0",
+  "main": "code.min.js",
+  "ui": "ui.html",
+  "documentAccess": "dynamic-page",
+  "editorType": ["figma"],
+  "permissions": ["currentuser"],
+  "networkAccess": {
+    "allowedDomains": ["https://figdoc4.vercel.app"]
+  }
+}
